@@ -1,0 +1,1 @@
+content of folder2 file1
